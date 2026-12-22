@@ -14,6 +14,22 @@ const {
 const express = require("express");
 
 const TOKEN = process.env.DISCORD_TOKEN;
+{
+  "name": "j2b-system",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
 const CLIENT_ID = process.env.CLIENT_ID;
 const GUILD_ID = process.env.GUILD_ID;
 
